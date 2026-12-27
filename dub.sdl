@@ -1,0 +1,15 @@
+name "import-sdl"
+description "try to import SDL's header files"
+authors "RiceShark"
+copyright "Copyright © 2026, rices"
+license "MPL-2.0"
+
+targetName "import_sdl"
+targetType "sourceLibrary"
+targetPath "build"
+importPaths "src"
+
+cImportPaths "external\\SDL3-3.4.22\\include"
+cImportPaths "external\\SDL3_image-3.4.8\\include"
+cImportPaths "external\\SDL3_mixer-3.2.6\\include"
+cImportPaths "external\\SDL3_ttf-3.2.2\\include"
